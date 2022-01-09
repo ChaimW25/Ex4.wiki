@@ -11,3 +11,6 @@ screenshot of case 15:
 Here is a short clip of our GUI while the game is running (case 11):
 
 ![ezgif com-gif-maker (3)](https://user-images.githubusercontent.com/74601548/148663364-b99f80aa-a9c5-438b-8bb9-bf441539f66e.gif)
+
+And for download:
+[Screen Recording - Made with RecordCast.zip](https://github.com/ChaimW25/Ex4/files/7834136/Screen.Recording.-.Made.with.RecordCast.zip)
